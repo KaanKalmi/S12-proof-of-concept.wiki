@@ -7,7 +7,7 @@ _Prins Bernhardplein 173, Amsterdam_
 ### Achtergrond informatie
 - BNR is een onafhankelijk nieuwsradio 
 - BNR staat voor Bussines Nieuws Radio
-
+- BNR verzorgt naast het belangrijkste zakelijke en financieel- economische nieuws ook duiding, verdieping en context- en opinievorming
 ### Project: Now Playing Livestream
 
 ### Wat moeten we nou precies maken?
