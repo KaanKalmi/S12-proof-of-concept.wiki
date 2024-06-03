@@ -5,6 +5,8 @@ _Menno van Boheman_
 _Prins Bernhardplein 173, Amsterdam_
 
 ### Achtergrond informatie
+- BNR is een onafhankelijk nieuwsradio 
+- BNR staat voor Bussines Nieuws Radio
 
 ### Project: Now Playing Livestream
 
