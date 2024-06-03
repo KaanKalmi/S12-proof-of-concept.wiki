@@ -1,6 +1,8 @@
-BNR
-Menno van Boheman
-Prins Bernhardplein 173, Amsterdam
+_BNR_
+
+_Menno van Boheman_
+
+_Prins Bernhardplein 173, Amsterdam_
 
 ### Project: Now Playing Livestream
 
