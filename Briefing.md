@@ -15,6 +15,7 @@ _Prins Bernhardplein 173, Amsterdam_
 ### Wat is het doel hiervan?
 
 ### Wie zijn de eindgebruikers?
+Luisteraars van BNR?
 
 ### Wat zijn de randvoorwaarden en verwachtingen van de opdrachtgever?
 
