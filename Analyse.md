@@ -8,3 +8,4 @@
   - Ook moet de grootte van het logo 1/6de zijn van de hoogte van de viewport
 * De CTA moet in het zwart/wit en boven/onder het 'artwork'
 * De brand matra is 'Blijf scherp'
+* De slices worden gebruikt als frames voor fotografisch content, denk aan een instagram post of iets
