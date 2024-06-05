@@ -1,4 +1,4 @@
-## Briefing
+# Briefing
 _BNR_
 
 _Menno van Boheman_
@@ -58,7 +58,7 @@ Email: menno.van.boheman@fdmediagroup.nl
 - De database is READ only voor ons je kan het niet aanpassen (naast de imgix)
 - business beats en gewone BNR krijgen we mee (wat afgespeeld word)
 
-## Wat ik heb meegenomen uit de BNR Guidelines:
+# Wat ik heb meegenomen uit de BNR Guidelines:
 * De font die gebruikt moet worden is Plus Jakarta Sans
 * De main kleuren zijn #FFD200 (geel), #000 (zwart), #D7D2CB (grijs).
   - Van de main kleuren is #FFD200 (geel) het accent kleur
