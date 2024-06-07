@@ -7,7 +7,7 @@ _Prins Bernhardplein 173, Amsterdam_
 
 Email: menno.van.boheman@fdmediagroup.nl
 
-### Achtergrond informatie
+**Achtergrond informatie**
 - BNR is een onafhankelijk nieuwsradio 
 - BNR staat voor Bussines Nieuws Radio
 - BNR verzorgt naast het belangrijkste zakelijke en financieel- economische nieuws ook duiding, verdieping en context- en opinievorming.
@@ -17,20 +17,20 @@ Email: menno.van.boheman@fdmediagroup.nl
 - 1+ miljoen luisteraars per maand
 - Een radiozender met muziek dat afspeelt en ook dat je nogsteeds bij blijft met wat er af gespeeld word bij BNR met bvb bulletins etc.
 
-### Project: Now Playing Livestream
+**Project: Now Playing Livestream**
 - SINGLE PAGE APPLICATION: Een landings pagina waar mensen kunnen luisteren naar liedjes en waar ook het laatste nieuws van BNR binnen komt, denk aan een blog met radio erbij.
 
-### Wat moeten we nou precies maken?
+**Wat moeten we nou precies maken?**
 - Een landings pagina waar mensen kunnen luisteren naar liedjes en waar ook het laatste nieuws van BNR binnen komt, denk aan een blog met radio erbij.
 
-### Wat is het doel hiervan?
+**Wat is het doel hiervan?**
 - mensen moeten naar de radio luisteren, zo lang mogelijk
 
-### Wie zijn de eindgebruikers?
+**Wie zijn de eindgebruikers?**
 - ondernemers, business to business doelgroep (nike bvb), mensen die in de ochend naar werk reizen bvb. Consumenten, professionals, mensen die meer kennis willen opdoen over hun werk/baan (zakelijke beslissers).
 - Mensen willen ook naar muziek luisteren (muziek radio)
 
-### Wat zijn de randvoorwaarden en verwachtingen van de opdrachtgever?
+**Wat zijn de randvoorwaarden en verwachtingen van de opdrachtgever?**
 - Nieuws kunnen zien
 - Muziek kunnen luisteren
 - Voldoen aan de BNR huisstijl
@@ -43,13 +43,13 @@ Email: menno.van.boheman@fdmediagroup.nl
 - De URL die gegeven word is een playlist met muziek
 - Je moet de player onafhankelijk maken dus het moet blijven spelen al ben je bezig met andere dingen.
 
-### Hoe moeten gebruikers de website ervaren?
+**Hoe moeten gebruikers de website ervaren?**
 - Je wilt het op de achtergrond gebruiken, je klikt op play en luistert muziek en wanneer je kijkt naar de pagina dat je ook gewoon kan lezen.
 
-### Wanneer en hoe leveren wij het project op?
+**Wanneer en hoe leveren wij het project op?**
 - 20/06/2024 (Donderdag)
 
-### Wat krijgen we mee
+**Wat krijgen we mee**
 - guidelines
 - huisstijl
 - livestream URL
