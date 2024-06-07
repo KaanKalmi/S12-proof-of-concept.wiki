@@ -5,7 +5,7 @@ _Menno van Boheman_
 
 _Prins Bernhardplein 173, Amsterdam_
 
-Email: menno.van.boheman@fdmediagroup.nl
+_Email: menno.van.boheman@fdmediagroup.nl_
 
 **Achtergrond informatie**
 - BNR is een onafhankelijk nieuwsradio 
@@ -69,3 +69,7 @@ Email: menno.van.boheman@fdmediagroup.nl
 * De CTA moet in het zwart/wit en boven/onder het 'artwork'
 * De brand matra is 'Blijf scherp'
 * De slices worden gebruikt als frames voor fotografisch content, denk aan een instagram post of iets
+
+# Mogelijke oplossingen die ik heb bedacht
+- Een website waar je radio vast staat onderin op mobile zodat het altijd de aandacht heeft
+- De artikels van BNR staan vervolgens ook op het scherm boven zodat mensen snel geinteresseerd raken in de artikels die BNR schrijft
