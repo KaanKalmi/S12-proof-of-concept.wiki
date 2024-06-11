@@ -10,6 +10,10 @@
 
 ![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/51ffc449-8160-4e3b-8dbf-2f35a9a6e956)
 
+### Tablet
+![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/7f865484-ce1e-44d5-b94a-cb8d8e2c947d)
+
+![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/a1e43099-e9f7-4aba-8d87-be36cbccc4b1)
 
 
 ##  Complexe front-end code dat ik heb gebruikt deze sprint:
