@@ -16,8 +16,8 @@
 ![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/a1e43099-e9f7-4aba-8d87-be36cbccc4b1)
 
 ### Desktop
-![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/4bcff1bb-aa6e-406a-8827-da16033ffb1c)
+![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/10cf9ec8-f7fe-427a-a697-5c520262ef0c)
 
-![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/6f066b32-ca3e-43fc-9971-9a6fe1004567)
+![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/e7fc9cd2-f868-4a45-b7ac-5a448e3aefd6)
 
 ##  Complexe front-end code dat ik heb gebruikt deze sprint:
