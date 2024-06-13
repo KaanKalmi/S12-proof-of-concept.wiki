@@ -1,9 +1,7 @@
 # Briefing
-_BNR_
+_BNR, Prins Bernhardplein 173, Amsterdam_
 
 _Menno van Boheman_
-
-_Prins Bernhardplein 173, Amsterdam_
 
 _Email: menno.van.boheman@fdmediagroup.nl_
 
