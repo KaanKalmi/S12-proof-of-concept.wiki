@@ -1,0 +1,4 @@
+- Op het werkvloer is er vaak al componenten die klaar staan, dus voor de kleine dingen moeten we zelf spieken
+- De radio heel prominent in beeld zetten! het is de hoofd functionaliteit
+- De player balkje is goed geplaatst het past bij de BNR site zelf
+- 
