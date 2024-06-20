@@ -21,7 +21,7 @@ Je ziet een aantal prototypes en complexe code van sprint 12, hiermee laat ik du
 ### Bewijslast:
 - [Integratie fase](https://github.com/KaanKalmi/S12-proof-of-concept/wiki/Integratie)
 ### Uitleg:
-Je kan een korte samenvatting lezen over hoe ik mijn site heb live gezet
+Je kan een korte samenvatting lezen over hoe ik mijn site heb live gezet, wat ik heb geïnstalleerd via de terminal, en de API/DB die ik heb gebruikt.
 ***
 - [x] **Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren**
 ### Bewijslast:
