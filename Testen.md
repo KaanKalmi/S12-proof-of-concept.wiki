@@ -27,6 +27,8 @@
 <img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/a36ca240-4ef7-47df-aa35-ecca6ccf190f" height=425 width=475>
 
 ## Na de performance update
+- [Performance update 1](https://github.com/KaanKalmi/S12-proof-of-concept/commit/420b19a75bd32d425564d90989c375b42db04944)
+- [Performance update 2](https://github.com/KaanKalmi/S12-proof-of-concept/commit/e12582b9576569a57cbb0e8d50359a031d43d1f4)
 <img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/5ea3f2c6-6b85-4419-b9b7-1abb094e987b" height=425 width=475>
 <img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/5bd57ad8-d0f8-4918-a0e8-75f7bf1e1728" height=425 width=475>
 
