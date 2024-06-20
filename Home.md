@@ -34,3 +34,4 @@ Je kan in de test fase lezen welke tests ik heb gedaan, wat de resultaten zijn e
 - [De repository met code](https://github.com/KaanKalmi/S12-proof-of-concept)
 - [Live URL](https://s12-proof-of-concept-95kt.onrender.com/)
 ### Uitleg:
+Valt niet veel uit te leggen hier, je hebt de repository link en de live URL...
