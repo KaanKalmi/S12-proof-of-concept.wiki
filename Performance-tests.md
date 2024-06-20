@@ -2,9 +2,9 @@
 [User test](https://github.com/KaanKalmi/S12-proof-of-concept/issues/5)
 
 # Code reviews
-- [Anna`s review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/4)
+- [Anna's review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/4)
 - [Inez d'r review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/3)
-- [Tygo`s en Tristan`s review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/2)
+- [Tygo's en Tristan's review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/2)
 
 # Performance tests
 ## Voor de performance update
