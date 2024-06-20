@@ -23,12 +23,12 @@
 
 # Performance tests
 ## Voor de performance update
-<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/07e22323-3802-435e-aa2c-f412ad32ad09" height=450 width=500 display=inline-block>
-<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/a36ca240-4ef7-47df-aa35-ecca6ccf190f" height=450 width=500 display=inline-block>
+<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/07e22323-3802-435e-aa2c-f412ad32ad09" height=425 width=475>
+<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/a36ca240-4ef7-47df-aa35-ecca6ccf190f" height=425 width=475>
 
 ## Na de performance update
-<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/5ea3f2c6-6b85-4419-b9b7-1abb094e987b" height=450 width=500 display=inline-block>
-<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/5bd57ad8-d0f8-4918-a0e8-75f7bf1e1728" height=450 width=500 display=inline-block>
+<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/5ea3f2c6-6b85-4419-b9b7-1abb094e987b" height=425 width=475>
+<img src="https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/5bd57ad8-d0f8-4918-a0e8-75f7bf1e1728" height=425 width=475>
 
 ### Hoe heeft dit bijdrage geleverd aan het eind product?
 - [BNR Logo verkleind](https://github.com/KaanKalmi/S12-proof-of-concept/commit/a8c893469964f694758692a932ef1ad6358ed90c)
