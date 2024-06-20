@@ -71,3 +71,42 @@ _Email: menno.van.boheman@fdmediagroup.nl_
 # Mogelijke oplossingen die ik heb bedacht
 - Een website waar je radio vast staat onderin op mobile zodat het altijd de aandacht heeft
 - De artikels van BNR staan vervolgens ook op het scherm boven zodat mensen snel geinteresseerd raken in de artikels die BNR schrijft
+
+
+# Principes en Conventies (S10 t/m S12)
+* responsive images
+* Feature branches
+* Pull requests
+* Loading optimization
+* CLS, FTP, LCP
+* Client side fetching
+* Form validation
+* view transitions
+* client side fetching
+* PE
+* pleasurable UI(animations, transitions etc)
+* client side scripting for UX
+* UML Diagram
+* Zero-State
+* Skeleton Loader
+* Refactoring
+
+## Welke heb ik toegepast?
+* responsive images
+* Loading optimization
+* CLS, FTP, LCP
+* Client side fetching
+* client side fetching
+* PE
+* pleasurable UI(animations, transitions etc)
+* client side scripting for UX
+* UML Diagram
+* Refactoring
+
+## Welke nog niet?
+* Feature branches
+* Pull requests
+* Form validation
+* view transitions
+* Zero-State
+* Skeleton Loader
