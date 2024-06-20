@@ -1,11 +1,19 @@
-# Prototype 1 tests
-## Before performance update
+# User test
+[User test](https://github.com/KaanKalmi/S12-proof-of-concept/issues/5)
+
+# Code reviews
+- [Anna`s review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/4)
+- [Inez d'r review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/3)
+- [Tygo`s en Tristan`s review](https://github.com/KaanKalmi/S12-proof-of-concept/issues/2)
+
+# Performance tests
+## Voor de performance update
 ### Desktop:
 ![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/07e22323-3802-435e-aa2c-f412ad32ad09)
 ### Mobile:
 ![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/a36ca240-4ef7-47df-aa35-ecca6ccf190f)
 
-## After performance update
+## Na de performance update
 ### Desktop:
 ![image](https://github.com/KaanKalmi/S12-proof-of-concept/assets/144000125/482243de-e0b9-4601-b2e4-135ecf120fd4)
 ### Mobile:
