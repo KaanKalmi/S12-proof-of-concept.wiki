@@ -93,21 +93,21 @@ _Email: menno.van.boheman@fdmediagroup.nl_
 * Refactoring
 
 ## Welke heb ik toegepast?
-* responsive images
+* Responsive images
    - [Codeblok](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/views/index.ejs#L11-L15)
 * Loading optimization
    - [Loading optimization van de afbeeldingen](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/public/styles/style.css#L145)
 * Lighthouse performance 
    - [CLS voorkomen met HTML attributen](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/views/index.ejs#L12)
-   - [LCP verminderen door Avif/WebP gebruik](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/views/index.ejs#L13-L14)
+   - [LCP verminderen door Avif/Webp gebruik](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/views/index.ejs#L13-L14)
 * Client side fetching
    - [Client side fetch](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/public/scripts/script.js#L1-L8)
 * PE
    - [HTML van Radio](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/views/partials/radio.ejs#L1-L24)
    - [JS van radio](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/public/scripts/script.js#L10-L48)
-* pleasurable UI(animations, transitions etc)
+* Pleasurable UI(animations, transitions etc.)
    - [Live Link voor Animations en Transition](https://s12-proof-of-concept-95kt.onrender.com/)
-* client side scripting for UX
+* Client side scripting for UX
    - [Client side script voor een fijner UX](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/public/scripts/script.js#L1-L48)
 * Refactoring
    - [Refactor 1](https://github.com/KaanKalmi/S12-proof-of-concept/commit/6e28db91e3afb6dbd3f5b67bf39db4c4e5c19107)
@@ -118,13 +118,13 @@ _Email: menno.van.boheman@fdmediagroup.nl_
 * Feature branches
 * Pull requests
 * Form validation
-* view transitions
+* View transitions
 * Zero-State
 * Skeleton Loader
 * UML Diagram
 
 ### Waarom heb ik ze nog niet toegepast?
-Voor de UML diagram, feature branches en Pull requests: Ik werktte alleen dus had ik ze niet nodig en een UML diagram zou hier ook overbodig zijn omdat ik maar 1 pagina hoefde te maken.
+Voor de UML diagram, feature branches en Pull requests: Ik werkte alleen dus had ik ze niet nodig en een UML diagram zou hier ook overbodig zijn omdat ik maar 1 pagina hoefde te maken.
 
 Form validation had ik ook niet nodig omdat ik geen form moest maken
 
