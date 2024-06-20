@@ -75,18 +75,18 @@ _Email: menno.van.boheman@fdmediagroup.nl_
 ***
 
 # Principes en Conventies (S10 t/m S12)
-* responsive images
+* Responsive images
 * Feature branches
 * Pull requests
 * Loading optimization
-* CLS, FTP, LCP
+* Lighthouse performance 
 * Client side fetching
 * Form validation
-* view transitions
-* client side fetching
+* View transitions
+* Client side fetching
 * PE
-* pleasurable UI(animations, transitions etc)
-* client side scripting for UX
+* Pleasurable UI(animations, transitions etc)
+* Client side scripting for UX
 * UML Diagram
 * Zero-State
 * Skeleton Loader
