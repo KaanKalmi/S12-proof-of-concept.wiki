@@ -84,7 +84,7 @@ _Email: menno.van.boheman@fdmediagroup.nl_
 * Form validation
 * View transitions
 * Client side fetching
-* PE
+* Progressive Enhancement
 * Pleasurable UI(animations, transitions etc)
 * Client side scripting for UX
 * UML Diagram
@@ -102,7 +102,7 @@ _Email: menno.van.boheman@fdmediagroup.nl_
    - [LCP verminderen door Avif/Webp gebruik](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/views/index.ejs#L13-L14)
 * Client side fetching
    - [Client side fetch](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/public/scripts/script.js#L1-L8)
-* PE
+* Progressive Enhancement
    - [HTML van Radio](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/views/partials/radio.ejs#L1-L24)
    - [JS van radio](https://github.com/KaanKalmi/S12-proof-of-concept/blob/20d45347c9493a3cf549831796d58bc5ab182cac/public/scripts/script.js#L10-L48)
 * Pleasurable UI(animations, transitions etc.)
