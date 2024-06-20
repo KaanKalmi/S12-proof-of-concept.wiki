@@ -1,0 +1,4 @@
+- Ik heb NPM geintegreerd in dit project dmv ```bash npm install```
+- Ik heb Nodemon gebruikt en dit ook in de package.json gezet
+- Ik heb de API en Database van BNR geintegreerd in de website
+- Ik heb de site live gezet via Render.
